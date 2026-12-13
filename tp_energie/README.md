@@ -81,6 +81,7 @@ pytest -v
 ```bash
 docker build -t energie-api:vN .
 docker run -d --name energie -p 8000:8000 -e API_KEY=ma-cle-secrete energie-api:vN
+sleep 5
 curl http://localhost:8000/health
 curl -X POST http://localhost:8000/predict \
   -H "Content-Type: application/json" -H "X-API-Key: ma-cle-secrete" \

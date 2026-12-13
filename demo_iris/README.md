@@ -130,6 +130,10 @@ docker run -d --name iris -p 8000:8000 -e API_KEY=demo-secret iris-api:v2
 ```bash
 docker ps
 ```
+Attendez 5 secondes que l'API démarre dans le conteneur :
+```bash
+sleep 5
+```
 ```bash
 curl http://localhost:8000/health
 ```
@@ -139,7 +143,8 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -
 
 ✅ Mêmes réponses qu'à l'étape 4.
 
-⚠️ `port is already allocated` : l'API de l'étape 4 tourne encore → **Ctrl + C** dans son terminal,
+⚠️ `curl: (52) Empty reply` ou `(56) Connection reset` : l'API démarrait encore, attendez et relancez le `curl`.
+`port is already allocated` : l'API de l'étape 4 tourne encore → **Ctrl + C** dans son terminal,
 puis `docker rm -f iris` et recommencez.
 
 ## Étape 8 — Observer la sécurité, puis nettoyer
