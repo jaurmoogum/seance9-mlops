@@ -165,7 +165,7 @@ docker stop iris
 docker rm iris
 ```
 
-✅ `appuser` (pas administrateur) ; seulement `app` et `modele` dans l'image ; le conteneur lancé **sans** clé
-s'arrête aussitôt avec `API_KEY absente` : c'est voulu.
+✅ `appuser` (pas administrateur) ; seulement `app`, `modele` et `requirements-api.txt` dans l'image ; le conteneur lancé
+**sans** clé s'arrête aussitôt avec un long message d'erreur dont la **dernière ligne** dit `API_KEY absente` : c'est voulu.
 
 > **Avant la pause :** lancez `docker pull python:3.12-slim`.

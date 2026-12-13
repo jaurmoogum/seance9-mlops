@@ -92,8 +92,8 @@ curl -X POST http://localhost:8000/predict \
 
 ```bash
 docker exec energie whoami                 # doit afficher : appuser
-docker exec energie ls /app                # app et modele, PAS mlflow.db ni tests
-docker run --rm energie-api:vN             # sans API_KEY : le conteneur doit refuser de démarrer
+docker exec energie ls /app                # app, modele, requirements-api.txt : PAS mlflow.db ni tests
+docker run --rm energie-api:vN             # sans API_KEY : refus de démarrer (lire la dernière ligne)
 ```
 
 ## Partie 5 — Rapport (10 min) · `RAPPORT.md`
