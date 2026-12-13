@@ -13,6 +13,7 @@ import joblib
 import pandas as pd
 import sklearn
 from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 # --- 1. Charger le modèle exporté et sa fiche d'identité -----------------------------
@@ -67,6 +68,12 @@ def verifier_cle(x_api_key: str | None = Header(default=None)):
 
 
 # --- 4. Routes ------------------------------------------------------------------------------
+@app.get("/", include_in_schema=False)
+def accueil():
+    """L'adresse de base ouvre directement la documentation interactive (Swagger)."""
+    return RedirectResponse(url="/docs")
+
+
 @app.get("/health")
 def health():
     return {"statut": "ok", "modele": info["nom"], "version_modele": info[____]}  # ✏️ À COMPLÉTER
