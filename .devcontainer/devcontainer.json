@@ -1,7 +1,7 @@
 {
   // Environnement de travail de la séance 9 (GitHub Codespaces ou VS Code Dev Containers)
   "name": "Seance 9 - Docker et MLflow",
-  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "build": { "dockerfile": "Dockerfile" },
   "features": {
     // Docker disponible à l'intérieur du Codespace
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
