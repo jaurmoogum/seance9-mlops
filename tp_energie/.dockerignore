@@ -1,0 +1,9 @@
+# Fichiers à NE PAS envoyer dans l'image Docker
+# (base MLflow, artefacts d'expériences, tests, secrets)
+____
+____
+tests/
+__pycache__/
+.pytest_cache/
+____
+RAPPORT.md

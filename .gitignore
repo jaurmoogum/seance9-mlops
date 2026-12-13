@@ -1,0 +1,11 @@
+# Fichiers générés : ne pas les envoyer sur GitHub
+mlflow.db
+mlruns/
+mlartifacts/
+modele/
+__pycache__/
+.pytest_cache/
+.env
+.DS_Store
+.Rhistory
+__MACOSX/

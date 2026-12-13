@@ -1,0 +1,9 @@
+# Bibliothèques nécessaires à l'API dans le conteneur Docker (et seulement celles-là).
+# scikit-learn doit avoir EXACTEMENT la même version que lors de l'entraînement.
+fastapi==0.168.0
+uvicorn==0.54.0
+pydantic==2.13.5
+scikit-learn==1.9.1
+numpy==2.5.3
+pandas==3.0.5
+joblib==1.6.0
